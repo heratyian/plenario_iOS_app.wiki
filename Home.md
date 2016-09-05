@@ -31,6 +31,7 @@ Users will open the app to a map view. The user must specify the dataset (crime,
 * View Controllers
     * MapViewController
     * SettingsViewController
+    * DataPointDetailViewController
 * Other Classes
 
 ### Data Models
@@ -44,3 +45,14 @@ Users will open the app to a map view. The user must specify the dataset (crime,
 ***
 
 ## MVP Milestones
+* Build out app architecture with Plenario data model
+* Query crime dataset in plenar.io API with dynamic geojson parameter
+* Tap annotation to see dataPointDetailViewController
+* Build out app for use with Chicago crime dataset
+* Add timeline parameter
+* Search map for locations and landmarks in the city
+* Color code annotations for data types
+    * red = violent crime
+    * green = 311 request
+    * blue = non-violent crime
+* Improve UI
