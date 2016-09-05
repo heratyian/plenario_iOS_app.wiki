@@ -56,3 +56,10 @@ Users will open the app to a map view. The user must specify the dataset (crime,
     * green = 311 request
     * blue = non-violent crime
 * Improve UI
+
+***
+
+## Mockups
+![ScreenShot](https://github.com/heratyian/plenario_iOS_app/blob/master/screenshots/plenario-populated.png)
+![ScreenShot](https://github.com/heratyian/plenario_iOS_app/blob/master/screenshots/plenario-formatting.png)
+![ScreenShot](https://github.com/heratyian/plenario_iOS_app/blob/master/screenshots/plenario-timeline.png)
