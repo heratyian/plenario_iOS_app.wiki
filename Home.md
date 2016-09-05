@@ -40,6 +40,7 @@ Users will open the app to a map view. The user must specify the dataset (crime,
         * Convenience Methods
     * PlenarioDataPoint (Struct)
         * Contains all the data for each data point
+
 ***
 
 ## MVP Milestones
