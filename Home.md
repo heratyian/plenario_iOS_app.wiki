@@ -13,3 +13,33 @@ The app is mainly targeted towards Chicago residents who might use it to learn m
 ### Experience
 
 Users will open the app to a map view. The user must specify the dataset (crime, red light camera tickets, red light camera locations, speed camera locations, 311 service requests, ordinance violations, landmarks, building permits, and/or food inspections. The user may also specify a timeframe (starting and end date) to populate data. The app will populate the map view with annotations at the geolocation of each data point. The user can then tap an annotation for a detail view.
+
+
+***
+
+## Technical
+
+### Screens
+* Map Screen (populate with data point annotations)
+* Settings Screen (select dataset, timeline, and customize query)
+
+### External Services
+* plenar.io (http://plenar.io/) a spatio-temporal API with Chicago civic data
+
+### Views, View Controllers, and Other Classes
+* Views
+* View Controllers
+    * MapViewController
+    * SettingsViewController
+* Other Classes
+
+### Data Models
+* Plenario
+    * PlenarioClient
+        * Constants
+        * Convenience Methods
+    * PlenarioDataPoint (Struct)
+        * Contains all the data for each data point
+***
+
+## MVP Milestones
