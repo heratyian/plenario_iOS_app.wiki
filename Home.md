@@ -8,8 +8,8 @@ Create an application where users can view Chicago civic data after selecting a 
 
 ### Audience
 
-The app is mainly targeted towards food-enthusiast who might use it to calculate their bills at restaurants.
+The app is mainly targeted towards Chicago residents who might use it to learn more about the daily happenings in their city.
 
 ### Experience
 
-Users will enter the main bill amount and then choose a tip percentage from the three options. The app will then calculate the final bill amount and show the separate tip amount that was added. Users can then choose to change the tip percentage according to their needs.
+Users will open the app to a map view. The user must specify the dataset (crime, red light camera tickets, red light camera locations, speed camera locations, 311 service requests, ordinance violations, landmarks, building permits, and/or food inspections. The user may also specify a timeframe (starting and end date) to populate data. The app will populate the map view with annotations at the geolocation of each data point. The user can then tap an annotation for a detail view.
